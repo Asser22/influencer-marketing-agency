@@ -1,0 +1,4 @@
+local/
+brief.md
+__pycache__/
+.env

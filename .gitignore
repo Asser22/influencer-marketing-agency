@@ -2,3 +2,8 @@ local/
 brief.md
 __pycache__/
 .env
+
+# Only sample CSV files belong in version control.
+*.csv
+!examples/**/*.csv
+!examples/*.csv
